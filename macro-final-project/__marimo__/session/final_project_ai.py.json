@@ -1,0 +1,175 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "VPaq",
+      "code_hash": "ed47dff360681f6cc859dc0fb07e0ef5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ajBA",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aUSk",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "UbjG",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PvOe",
+      "code_hash": "3982de3f53b44ae99fc2f92cb41ced60",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MbkW",
+      "code_hash": "02634fa37adf20f1aeba3ad2542f5e30",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"load-the-imf-data\">Load the IMF Data</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "rJrM",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "kLPy",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "FtUj",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "gDOH",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "npvZ",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "YsBD",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "akGW",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "LkEb",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "yGhO",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "VnfH",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "dSVw",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Atdn",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZNUM",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "QPcO",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "UDKS",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "VVOz",
+      "code_hash": "2071372717a3b5432308c88904e05b23",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"summary-table-country-level-debt-statistics\">Summary Table: Country-Level Debt Statistics</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NljH",
+      "code_hash": "f032d66f0f64ae3a2ca457e39270da25",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='NljH-0' random-id='22c885c9-85f4-48b1-176c-c4b2fa37d60b'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;entity&#92;&quot;:&#92;&quot;Eritrea&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-9.53,&#92;&quot;avg_debt&#92;&quot;:227.67,&#92;&quot;max_debt&#92;&quot;:290.39,&#92;&quot;min_debt&#92;&quot;:171.57,&#92;&quot;first_debt&#92;&quot;:219.1,&#92;&quot;last_debt&#92;&quot;:260.39,&#92;&quot;first_year&#92;&quot;:2000,&#92;&quot;last_year&#92;&quot;:2019,&#92;&quot;n_obs&#92;&quot;:20},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Liberia&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-1.96,&#92;&quot;avg_debt&#92;&quot;:185.8,&#92;&quot;max_debt&#92;&quot;:600.11,&#92;&quot;min_debt&#92;&quot;:20.5,&#92;&quot;first_debt&#92;&quot;:468.07,&#92;&quot;last_debt&#92;&quot;:55.09,&#92;&quot;first_year&#92;&quot;:2000,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:26},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Sudan&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-3.97,&#92;&quot;avg_debt&#92;&quot;:168.61,&#92;&quot;max_debt&#92;&quot;:495.2,&#92;&quot;min_debt&#92;&quot;:53.69,&#92;&quot;first_debt&#92;&quot;:495.2,&#92;&quot;last_debt&#92;&quot;:204.4,&#92;&quot;first_year&#92;&quot;:1992,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:34},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Lebanon&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-2.85,&#92;&quot;avg_debt&#92;&quot;:166.8,&#92;&quot;max_debt&#92;&quot;:357.45,&#92;&quot;min_debt&#92;&quot;:131.06,&#92;&quot;first_debt&#92;&quot;:148.08,&#92;&quot;last_debt&#92;&quot;:139.41,&#92;&quot;first_year&#92;&quot;:2000,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:26},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Japan&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-3.71,&#92;&quot;avg_debt&#92;&quot;:153.65,&#92;&quot;max_debt&#92;&quot;:228.77,&#92;&quot;min_debt&#92;&quot;:54.09,&#92;&quot;first_debt&#92;&quot;:54.82,&#92;&quot;last_debt&#92;&quot;:204.78,&#92;&quot;first_year&#92;&quot;:1990,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:36},{&#92;&quot;entity&#92;&quot;:&#92;&quot;S&#92;&#92;u00e3o Tom&#92;&#92;u00e9 and Pr&#92;&#92;u00edncipe&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:2.6,&#92;&quot;avg_debt&#92;&quot;:147.27,&#92;&quot;max_debt&#92;&quot;:418.38,&#92;&quot;min_debt&#92;&quot;:59.13,&#92;&quot;first_debt&#92;&quot;:418.38,&#92;&quot;last_debt&#92;&quot;:59.13,&#92;&quot;first_year&#92;&quot;:2001,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:25},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Greece&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-0.71,&#92;&quot;avg_debt&#92;&quot;:135.09,&#92;&quot;max_debt&#92;&quot;:209.93,&#92;&quot;min_debt&#92;&quot;:74.19,&#92;&quot;first_debt&#92;&quot;:74.19,&#92;&quot;last_debt&#92;&quot;:146.56,&#92;&quot;first_year&#92;&quot;:1990,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:36},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Italy&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:0.95,&#92;&quot;avg_debt&#92;&quot;:121.47,&#92;&quot;max_debt&#92;&quot;:154.38,&#92;&quot;min_debt&#92;&quot;:101.71,&#92;&quot;first_debt&#92;&quot;:101.71,&#92;&quot;last_debt&#92;&quot;:137.1,&#92;&quot;first_year&#92;&quot;:1990,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:36},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Syria&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-2.75,&#92;&quot;avg_debt&#92;&quot;:120.65,&#92;&quot;max_debt&#92;&quot;:189.76,&#92;&quot;min_debt&#92;&quot;:30.02,&#92;&quot;first_debt&#92;&quot;:189.76,&#92;&quot;last_debt&#92;&quot;:30.02,&#92;&quot;first_year&#92;&quot;:1990,&#92;&quot;last_year&#92;&quot;:2010,&#92;&quot;n_obs&#92;&quot;:21},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Guinea-Bissau&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-1.7,&#92;&quot;avg_debt&#92;&quot;:110.44,&#92;&quot;max_debt&#92;&quot;:217.14,&#92;&quot;min_debt&#92;&quot;:45.62,&#92;&quot;first_debt&#92;&quot;:94.33,&#92;&quot;last_debt&#92;&quot;:75.1,&#92;&quot;first_year&#92;&quot;:1997,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:29}&#93;&quot;' data-total-rows='198' data-total-columns='10' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;entity&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;avg_primary_balance&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;avg_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;max_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;min_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;first_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;last_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;first_year&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;last_year&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;n_obs&quot;,&#91;&quot;integer&quot;,&quot;u32&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
