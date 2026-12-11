@@ -6,7 +6,7 @@
   },
   "cells": [
     {
-      "id": "VPaq",
+      "id": "Hbol",
       "code_hash": "ed47dff360681f6cc859dc0fb07e0ef5",
       "outputs": [
         {
@@ -19,31 +19,59 @@
       "console": []
     },
     {
-      "id": "ajBA",
-      "code_hash": null,
-      "outputs": [],
+      "id": "MJUe",
+      "code_hash": "4612e62cab2bcced9466b51b92bd043e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"item-1-the-government-budget-flow-equation\">Item 1: The Government Budget Flow Equation</h3></span>"
+          }
+        }
+      ],
       "console": []
     },
     {
-      "id": "aUSk",
-      "code_hash": null,
-      "outputs": [],
+      "id": "vblA",
+      "code_hash": "73bcc7fc56157fcf580f6af8f52e179f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><marimo-tex class=\"arithmatex\">||[B_{t+1} = (1 + r_{t+1}) B_t + G_t - T_t||]</marimo-tex></span>"
+          }
+        }
+      ],
       "console": []
     },
     {
-      "id": "UbjG",
-      "code_hash": null,
-      "outputs": [],
+      "id": "bkHC",
+      "code_hash": "11d26d759a336613a328e61a1c71a4c3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><marimo-tex class=\"arithmatex\">||[\\frac{B_{t+1}}{Y_{t+1}} \\frac{Y_{t+1}}{Y_t} = (1 + r_{t+1}) \\frac{B_t}{Y_t} + \\frac{D_t}{Y_t}, \\qquad D_t = G_t - T_t||]</marimo-tex></span>"
+          }
+        }
+      ],
       "console": []
     },
     {
-      "id": "PvOe",
-      "code_hash": "3982de3f53b44ae99fc2f92cb41ced60",
-      "outputs": [],
+      "id": "lEQa",
+      "code_hash": "90bb39498b586365afcaafee4c452cb2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><marimo-tex class=\"arithmatex\">||[\\frac{B_{t+1}}{Y_{t+1}} = \\frac{1 + r_{t+1}}{1 + g_{t+1}} \\frac{B_t}{Y_t} + \\frac{1}{1 + g_{t+1}} \\frac{D_t}{Y_t}||]</marimo-tex></span>"
+          }
+        }
+      ],
       "console": []
     },
     {
-      "id": "MbkW",
+      "id": "PKri",
       "code_hash": "02634fa37adf20f1aeba3ad2542f5e30",
       "outputs": [
         {
@@ -56,119 +84,323 @@
       "console": []
     },
     {
-      "id": "rJrM",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "kLPy",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "FtUj",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "gDOH",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "npvZ",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "YsBD",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "akGW",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "LkEb",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "yGhO",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "VnfH",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "dSVw",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "Atdn",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "ZNUM",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "QPcO",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "UDKS",
-      "code_hash": null,
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "VVOz",
-      "code_hash": "2071372717a3b5432308c88904e05b23",
+      "id": "Xref",
+      "code_hash": "af0abfc0e077f91268368c1f7fa6a1ba",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"summary-table-country-level-debt-statistics\">Summary Table: Country-Level Debt Statistics</h3></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"imf-fiscal-monitor-via-the-datamapper-api\">IMF Fiscal Monitor via the DataMapper API</h3></span>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "NljH",
-      "code_hash": "f032d66f0f64ae3a2ca457e39270da25",
+      "id": "SFPL",
+      "code_hash": "247fd92f7a91ba8c44a9b0d69764df07",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='NljH-0' random-id='22c885c9-85f4-48b1-176c-c4b2fa37d60b'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;entity&#92;&quot;:&#92;&quot;Eritrea&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-9.53,&#92;&quot;avg_debt&#92;&quot;:227.67,&#92;&quot;max_debt&#92;&quot;:290.39,&#92;&quot;min_debt&#92;&quot;:171.57,&#92;&quot;first_debt&#92;&quot;:219.1,&#92;&quot;last_debt&#92;&quot;:260.39,&#92;&quot;first_year&#92;&quot;:2000,&#92;&quot;last_year&#92;&quot;:2019,&#92;&quot;n_obs&#92;&quot;:20},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Liberia&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-1.96,&#92;&quot;avg_debt&#92;&quot;:185.8,&#92;&quot;max_debt&#92;&quot;:600.11,&#92;&quot;min_debt&#92;&quot;:20.5,&#92;&quot;first_debt&#92;&quot;:468.07,&#92;&quot;last_debt&#92;&quot;:55.09,&#92;&quot;first_year&#92;&quot;:2000,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:26},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Sudan&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-3.97,&#92;&quot;avg_debt&#92;&quot;:168.61,&#92;&quot;max_debt&#92;&quot;:495.2,&#92;&quot;min_debt&#92;&quot;:53.69,&#92;&quot;first_debt&#92;&quot;:495.2,&#92;&quot;last_debt&#92;&quot;:204.4,&#92;&quot;first_year&#92;&quot;:1992,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:34},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Lebanon&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-2.85,&#92;&quot;avg_debt&#92;&quot;:166.8,&#92;&quot;max_debt&#92;&quot;:357.45,&#92;&quot;min_debt&#92;&quot;:131.06,&#92;&quot;first_debt&#92;&quot;:148.08,&#92;&quot;last_debt&#92;&quot;:139.41,&#92;&quot;first_year&#92;&quot;:2000,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:26},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Japan&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-3.71,&#92;&quot;avg_debt&#92;&quot;:153.65,&#92;&quot;max_debt&#92;&quot;:228.77,&#92;&quot;min_debt&#92;&quot;:54.09,&#92;&quot;first_debt&#92;&quot;:54.82,&#92;&quot;last_debt&#92;&quot;:204.78,&#92;&quot;first_year&#92;&quot;:1990,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:36},{&#92;&quot;entity&#92;&quot;:&#92;&quot;S&#92;&#92;u00e3o Tom&#92;&#92;u00e9 and Pr&#92;&#92;u00edncipe&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:2.6,&#92;&quot;avg_debt&#92;&quot;:147.27,&#92;&quot;max_debt&#92;&quot;:418.38,&#92;&quot;min_debt&#92;&quot;:59.13,&#92;&quot;first_debt&#92;&quot;:418.38,&#92;&quot;last_debt&#92;&quot;:59.13,&#92;&quot;first_year&#92;&quot;:2001,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:25},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Greece&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-0.71,&#92;&quot;avg_debt&#92;&quot;:135.09,&#92;&quot;max_debt&#92;&quot;:209.93,&#92;&quot;min_debt&#92;&quot;:74.19,&#92;&quot;first_debt&#92;&quot;:74.19,&#92;&quot;last_debt&#92;&quot;:146.56,&#92;&quot;first_year&#92;&quot;:1990,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:36},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Italy&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:0.95,&#92;&quot;avg_debt&#92;&quot;:121.47,&#92;&quot;max_debt&#92;&quot;:154.38,&#92;&quot;min_debt&#92;&quot;:101.71,&#92;&quot;first_debt&#92;&quot;:101.71,&#92;&quot;last_debt&#92;&quot;:137.1,&#92;&quot;first_year&#92;&quot;:1990,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:36},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Syria&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-2.75,&#92;&quot;avg_debt&#92;&quot;:120.65,&#92;&quot;max_debt&#92;&quot;:189.76,&#92;&quot;min_debt&#92;&quot;:30.02,&#92;&quot;first_debt&#92;&quot;:189.76,&#92;&quot;last_debt&#92;&quot;:30.02,&#92;&quot;first_year&#92;&quot;:1990,&#92;&quot;last_year&#92;&quot;:2010,&#92;&quot;n_obs&#92;&quot;:21},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Guinea-Bissau&#92;&quot;,&#92;&quot;avg_primary_balance&#92;&quot;:-1.7,&#92;&quot;avg_debt&#92;&quot;:110.44,&#92;&quot;max_debt&#92;&quot;:217.14,&#92;&quot;min_debt&#92;&quot;:45.62,&#92;&quot;first_debt&#92;&quot;:94.33,&#92;&quot;last_debt&#92;&quot;:75.1,&#92;&quot;first_year&#92;&quot;:1997,&#92;&quot;last_year&#92;&quot;:2025,&#92;&quot;n_obs&#92;&quot;:29}&#93;&quot;' data-total-rows='198' data-total-columns='10' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;entity&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;avg_primary_balance&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;avg_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;max_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;min_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;first_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;last_debt&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;first_year&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;last_year&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;n_obs&quot;,&#91;&quot;integer&quot;,&quot;u32&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/plain": ""
           }
         }
       ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "a7a00f58d6840d39ff2f006d9ae8517f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "6863a282ae5697a3ae0133e0b96149b1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='RGSE-0' random-id='6891e684-29c9-b6a3-23c9-f11bb5f59867'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1990,&#92;&quot;value&#92;&quot;:-1.222290110938,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false},{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1991,&#92;&quot;value&#92;&quot;:-1.5396295534965,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false},{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1992,&#92;&quot;value&#92;&quot;:-1.470933768346,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false},{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1993,&#92;&quot;value&#92;&quot;:-1.3616674779041,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false},{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1994,&#92;&quot;value&#92;&quot;:-1.352929338519,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false},{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1995,&#92;&quot;value&#92;&quot;:-2.1254879284847,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false},{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1996,&#92;&quot;value&#92;&quot;:-0.3541320028224,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false},{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1997,&#92;&quot;value&#92;&quot;:0.61063786071668,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false},{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1998,&#92;&quot;value&#92;&quot;:0.40120083928765,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false},{&#92;&quot;entity_id&#92;&quot;:&#92;&quot;ADVEC&#92;&quot;,&#92;&quot;entity&#92;&quot;:&#92;&quot;Advanced economies&#92;&quot;,&#92;&quot;kind&#92;&quot;:&#92;&quot;group&#92;&quot;,&#92;&quot;year&#92;&quot;:1999,&#92;&quot;value&#92;&quot;:0.13074682575157,&#92;&quot;indicator&#92;&quot;:&#92;&quot;GGCBP_G01_PGDP_PT&#92;&quot;,&#92;&quot;unit&#92;&quot;:&#92;&quot;% of Potential GDP&#92;&quot;,&#92;&quot;dataset&#92;&quot;:&#92;&quot;FM&#92;&quot;,&#92;&quot;source&#92;&quot;:&#92;&quot;Fiscal Monitor (October 2026)&#92;&quot;,&#92;&quot;is_projection&#92;&quot;:false}&#93;&quot;' data-total-rows='3135' data-total-columns='10' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;entity_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;entity&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;kind&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;year&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;value&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;indicator&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;unit&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;dataset&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;source&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;is_projection&quot;,&#91;&quot;boolean&quot;,&quot;bool&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "53cae28fc72240c7b58cf8077669dd0d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>% of Potential GDP</strong> &nbsp;|&nbsp; rows: 3,135 &nbsp;|&nbsp;\nentities: 91 (81 countries,\n10 aggregates) &nbsp;|&nbsp;\nyears: 1990\u20132031\n(projections from 2026)</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "1787404195f03552504bf408a00cee8f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"primary-balance-over-time\">Primary balance over time</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "d5f5c74c7a00dc2e229fbf1b8a4fb29c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "0d13f9389b5f5782af8b27b7de4f39a3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='nWHF-0' random-id='4cd6cc81-2cdb-9308-e108-5b892bf794d6'><marimo-dropdown data-initial-value='&#91;&quot;United States&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eEntity&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;Afghanistan&quot;,&quot;Albania&quot;,&quot;Algeria&quot;,&quot;Andorra&quot;,&quot;Angola&quot;,&quot;Anguilla&quot;,&quot;Antigua and Barbuda&quot;,&quot;Argentina&quot;,&quot;Armenia&quot;,&quot;Aruba&quot;,&quot;Australia&quot;,&quot;Austria&quot;,&quot;Azerbaijan&quot;,&quot;Bahamas, The&quot;,&quot;Bahrain&quot;,&quot;Bangladesh&quot;,&quot;Barbados&quot;,&quot;Belarus&quot;,&quot;Belgium&quot;,&quot;Belize&quot;,&quot;Benin&quot;,&quot;Bhutan&quot;,&quot;Bolivia&quot;,&quot;Bosnia and Herzegovina&quot;,&quot;Botswana&quot;,&quot;Brazil&quot;,&quot;Brunei Darussalam&quot;,&quot;Bulgaria&quot;,&quot;Burkina Faso&quot;,&quot;Burundi&quot;,&quot;Cabo Verde&quot;,&quot;Cambodia&quot;,&quot;Cameroon&quot;,&quot;Canada&quot;,&quot;Central African Republic&quot;,&quot;Chad&quot;,&quot;Chile&quot;,&quot;China, People&#x27;s Republic of&quot;,&quot;Colombia&quot;,&quot;Comoros&quot;,&quot;Congo, Dem. Rep. of the&quot;,&quot;Congo, Republic of &quot;,&quot;Costa Rica&quot;,&quot;Croatia&quot;,&quot;Cyprus&quot;,&quot;Czech Republic&quot;,&quot;C\u00f4te d&#x27;Ivoire&quot;,&quot;Denmark&quot;,&quot;Djibouti&quot;,&quot;Dominica&quot;,&quot;Dominican Republic&quot;,&quot;Ecuador&quot;,&quot;Egypt&quot;,&quot;El Salvador&quot;,&quot;Equatorial Guinea&quot;,&quot;Eritrea&quot;,&quot;Estonia&quot;,&quot;Eswatini&quot;,&quot;Ethiopia&quot;,&quot;Fiji&quot;,&quot;Finland&quot;,&quot;France&quot;,&quot;Gabon&quot;,&quot;Gambia, The&quot;,&quot;Georgia&quot;,&quot;Germany&quot;,&quot;Ghana&quot;,&quot;Greece&quot;,&quot;Grenada&quot;,&quot;Guatemala&quot;,&quot;Guinea&quot;,&quot;Guinea-Bissau&quot;,&quot;Guyana&quot;,&quot;Haiti&quot;,&quot;Honduras&quot;,&quot;Hong Kong SAR&quot;,&quot;Hungary&quot;,&quot;Iceland&quot;,&quot;India&quot;,&quot;Indonesia&quot;,&quot;Iran&quot;,&quot;Iraq&quot;,&quot;Ireland&quot;,&quot;Israel&quot;,&quot;Italy&quot;,&quot;Jamaica&quot;,&quot;Japan&quot;,&quot;Jordan&quot;,&quot;Kazakhstan&quot;,&quot;Kenya&quot;,&quot;Kiribati&quot;,&quot;Korea, Republic of&quot;,&quot;Kosovo&quot;,&quot;Kuwait&quot;,&quot;Kyrgyz Republic&quot;,&quot;Lao P.D.R.&quot;,&quot;Latvia&quot;,&quot;Lebanon&quot;,&quot;Lesotho&quot;,&quot;Liberia&quot;,&quot;Libya&quot;,&quot;Lithuania&quot;,&quot;Luxembourg&quot;,&quot;Macao SAR&quot;,&quot;Madagascar&quot;,&quot;Malawi&quot;,&quot;Malaysia&quot;,&quot;Maldives&quot;,&quot;Mali&quot;,&quot;Malta&quot;,&quot;Marshall Islands&quot;,&quot;Mauritania&quot;,&quot;Mauritius&quot;,&quot;Mexico&quot;,&quot;Micronesia, Fed. States of&quot;,&quot;Moldova&quot;,&quot;Mongolia&quot;,&quot;Montenegro&quot;,&quot;Morocco&quot;,&quot;Mozambique&quot;,&quot;Myanmar&quot;,&quot;Namibia&quot;,&quot;Nepal&quot;,&quot;Netherlands&quot;,&quot;New Zealand&quot;,&quot;Nicaragua&quot;,&quot;Niger&quot;,&quot;Nigeria&quot;,&quot;North Macedonia &quot;,&quot;Norway&quot;,&quot;Oman&quot;,&quot;Pakistan&quot;,&quot;Panama&quot;,&quot;Papua New Guinea&quot;,&quot;Paraguay&quot;,&quot;Peru&quot;,&quot;Philippines&quot;,&quot;Poland&quot;,&quot;Portugal&quot;,&quot;Puerto Rico&quot;,&quot;Qatar&quot;,&quot;Romania&quot;,&quot;Russian Federation&quot;,&quot;Rwanda&quot;,&quot;Saint Kitts and Nevis&quot;,&quot;Saint Lucia&quot;,&quot;Saint Vincent and the Grenadines&quot;,&quot;San Marino&quot;,&quot;Saudi Arabia&quot;,&quot;Senegal&quot;,&quot;Serbia&quot;,&quot;Seychelles&quot;,&quot;Sierra Leone&quot;,&quot;Slovak Republic&quot;,&quot;Slovenia&quot;,&quot;Solomon Islands&quot;,&quot;South Africa&quot;,&quot;South Sudan, Republic of&quot;,&quot;Spain&quot;,&quot;Sri Lanka&quot;,&quot;Sudan&quot;,&quot;Suriname&quot;,&quot;Sweden&quot;,&quot;Switzerland&quot;,&quot;Syria&quot;,&quot;S\u00e3o Tom\u00e9 and Pr\u00edncipe&quot;,&quot;Tajikistan&quot;,&quot;Tanzania&quot;,&quot;Thailand&quot;,&quot;Timor-Leste&quot;,&quot;Togo&quot;,&quot;Tonga&quot;,&quot;Trinidad and Tobago&quot;,&quot;Tunisia&quot;,&quot;Tuvalu&quot;,&quot;T\u00fcrkiye, Republic of&quot;,&quot;Uganda&quot;,&quot;Ukraine&quot;,&quot;United Arab Emirates&quot;,&quot;United Kingdom&quot;,&quot;United States&quot;,&quot;Uruguay&quot;,&quot;Uzbekistan&quot;,&quot;Vanuatu&quot;,&quot;Venezuela&quot;,&quot;Vietnam&quot;,&quot;Yemen&quot;,&quot;Zambia&quot;,&quot;Zimbabwe&quot;,&quot;Advanced G-20  (aggregate)&quot;,&quot;Advanced economies  (aggregate)&quot;,&quot;Emerging G-20  (aggregate)&quot;,&quot;Emerging Market and Middle-Income Economies  (aggregate)&quot;,&quot;Emerging and Middle-Income Asia  (aggregate)&quot;,&quot;Emerging and Middle-Income Europe  (aggregate)&quot;,&quot;Emerging and Middle-Income Latin America  (aggregate)&quot;,&quot;Emerging and Middle-Income Middle East and North Africa and Pakistan  (aggregate)&quot;,&quot;Euro area  (aggregate)&quot;,&quot;Low-Income Developing Asia  (aggregate)&quot;,&quot;Low-Income Developing Countries  (aggregate)&quot;,&quot;Low-Income Developing Latin America  (aggregate)&quot;,&quot;Low-Income Developing Oil Producers  (aggregate)&quot;,&quot;Low-Income Developing Others  (aggregate)&quot;,&quot;Low-Income Developing Sub-Saharan Africa  (aggregate)&quot;,&quot;Major advanced economies (G7)  (aggregate)&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "606ff0a097d6b2c86eda542f9e0d3217",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "b31b4450d6f41b74d914a267e59a4083",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-plotly data-figure='{&quot;data&quot;:&#91;{&quot;hovertemplate&quot;:&quot;%{y:.2f}% of GDP&#92;u003cextra&#92;u003eActual&#92;u003c/extra&#92;u003e&quot;,&quot;line&quot;:{&quot;color&quot;:&quot;#2a78d6&quot;,&quot;dash&quot;:&quot;solid&quot;,&quot;width&quot;:2},&quot;mode&quot;:&quot;lines&quot;,&quot;name&quot;:&quot;Actual&quot;,&quot;x&quot;:{&quot;dtype&quot;:&quot;i2&quot;,&quot;bdata&quot;:&quot;0QfSB9MH1AfVB9YH1wfYB9kH2gfbB9wH3QfeB98H4AfhB+IH4wfkB+UH5gfnB+gH6Qc=&quot;},&quot;y&quot;:{&quot;dtype&quot;:&quot;f8&quot;,&quot;bdata&quot;:&quot;MHWny61K/D8Ls1q6Lnn7v4F9RmVTfgbArtIAESrOAsBwUHK24Ffxv791Y39X6bK/qmn05TsX679BHZ1XS1sSwImBxsxzkybAOLXlKJbuIcDtKInzWK0dwEPlgBWanhfANWD8O6+rBMBTSuxQg3IAwCWRYfBeFPu/LabUIzD+AsAfF8NeIz8GwDli/y0HzwjALWsC7XQ4DMD1BeSVkicowAQn/pOccSLA7DTBm50R8L9S2VQF3GkTwFS13GY2hRLA7FhDwsMKD8A=&quot;},&quot;type&quot;:&quot;scatter&quot;},{&quot;hovertemplate&quot;:&quot;%{y:.2f}% of GDP&#92;u003cextra&#92;u003eIMF projection&#92;u003c/extra&#92;u003e&quot;,&quot;line&quot;:{&quot;color&quot;:&quot;#2a78d6&quot;,&quot;dash&quot;:&quot;dash&quot;,&quot;width&quot;:2},&quot;mode&quot;:&quot;lines&quot;,&quot;name&quot;:&quot;IMF projection&quot;,&quot;x&quot;:{&quot;dtype&quot;:&quot;i2&quot;,&quot;bdata&quot;:&quot;6QfqB+sH7AftB+4H7wc=&quot;},&quot;y&quot;:{&quot;dtype&quot;:&quot;f8&quot;,&quot;bdata&quot;:&quot;7FhDwsMKD8Dp+uPgHbITwJW6VyZPqQ/ADt7khYg7D8D/l+53n4INwByLep0FeQzAVIBG7FYCC8A=&quot;},&quot;type&quot;:&quot;scatter&quot;}&#93;,&quot;layout&quot;:{&quot;template&quot;:{&quot;data&quot;:{&quot;histogram2dcontour&quot;:&#91;{&quot;type&quot;:&quot;histogram2dcontour&quot;,&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;},&quot;colorscale&quot;:&#91;&#91;0.0,&quot;#0d0887&quot;&#93;,&#91;0.1111111111111111,&quot;#46039f&quot;&#93;,&#91;0.2222222222222222,&quot;#7201a8&quot;&#93;,&#91;0.3333333333333333,&quot;#9c179e&quot;&#93;,&#91;0.4444444444444444,&quot;#bd3786&quot;&#93;,&#91;0.5555555555555556,&quot;#d8576b&quot;&#93;,&#91;0.6666666666666666,&quot;#ed7953&quot;&#93;,&#91;0.7777777777777778,&quot;#fb9f3a&quot;&#93;,&#91;0.8888888888888888,&quot;#fdca26&quot;&#93;,&#91;1.0,&quot;#f0f921&quot;&#93;&#93;}&#93;,&quot;choropleth&quot;:&#91;{&quot;type&quot;:&quot;choropleth&quot;,&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}&#93;,&quot;histogram2d&quot;:&#91;{&quot;type&quot;:&quot;histogram2d&quot;,&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;},&quot;colorscale&quot;:&#91;&#91;0.0,&quot;#0d0887&quot;&#93;,&#91;0.1111111111111111,&quot;#46039f&quot;&#93;,&#91;0.2222222222222222,&quot;#7201a8&quot;&#93;,&#91;0.3333333333333333,&quot;#9c179e&quot;&#93;,&#91;0.4444444444444444,&quot;#bd3786&quot;&#93;,&#91;0.5555555555555556,&quot;#d8576b&quot;&#93;,&#91;0.6666666666666666,&quot;#ed7953&quot;&#93;,&#91;0.7777777777777778,&quot;#fb9f3a&quot;&#93;,&#91;0.8888888888888888,&quot;#fdca26&quot;&#93;,&#91;1.0,&quot;#f0f921&quot;&#93;&#93;}&#93;,&quot;heatmap&quot;:&#91;{&quot;type&quot;:&quot;heatmap&quot;,&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;},&quot;colorscale&quot;:&#91;&#91;0.0,&quot;#0d0887&quot;&#93;,&#91;0.1111111111111111,&quot;#46039f&quot;&#93;,&#91;0.2222222222222222,&quot;#7201a8&quot;&#93;,&#91;0.3333333333333333,&quot;#9c179e&quot;&#93;,&#91;0.4444444444444444,&quot;#bd3786&quot;&#93;,&#91;0.5555555555555556,&quot;#d8576b&quot;&#93;,&#91;0.6666666666666666,&quot;#ed7953&quot;&#93;,&#91;0.7777777777777778,&quot;#fb9f3a&quot;&#93;,&#91;0.8888888888888888,&quot;#fdca26&quot;&#93;,&#91;1.0,&quot;#f0f921&quot;&#93;&#93;}&#93;,&quot;contourcarpet&quot;:&#91;{&quot;type&quot;:&quot;contourcarpet&quot;,&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}&#93;,&quot;contour&quot;:&#91;{&quot;type&quot;:&quot;contour&quot;,&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;},&quot;colorscale&quot;:&#91;&#91;0.0,&quot;#0d0887&quot;&#93;,&#91;0.1111111111111111,&quot;#46039f&quot;&#93;,&#91;0.2222222222222222,&quot;#7201a8&quot;&#93;,&#91;0.3333333333333333,&quot;#9c179e&quot;&#93;,&#91;0.4444444444444444,&quot;#bd3786&quot;&#93;,&#91;0.5555555555555556,&quot;#d8576b&quot;&#93;,&#91;0.6666666666666666,&quot;#ed7953&quot;&#93;,&#91;0.7777777777777778,&quot;#fb9f3a&quot;&#93;,&#91;0.8888888888888888,&quot;#fdca26&quot;&#93;,&#91;1.0,&quot;#f0f921&quot;&#93;&#93;}&#93;,&quot;surface&quot;:&#91;{&quot;type&quot;:&quot;surface&quot;,&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;},&quot;colorscale&quot;:&#91;&#91;0.0,&quot;#0d0887&quot;&#93;,&#91;0.1111111111111111,&quot;#46039f&quot;&#93;,&#91;0.2222222222222222,&quot;#7201a8&quot;&#93;,&#91;0.3333333333333333,&quot;#9c179e&quot;&#93;,&#91;0.4444444444444444,&quot;#bd3786&quot;&#93;,&#91;0.5555555555555556,&quot;#d8576b&quot;&#93;,&#91;0.6666666666666666,&quot;#ed7953&quot;&#93;,&#91;0.7777777777777778,&quot;#fb9f3a&quot;&#93;,&#91;0.8888888888888888,&quot;#fdca26&quot;&#93;,&#91;1.0,&quot;#f0f921&quot;&#93;&#93;}&#93;,&quot;mesh3d&quot;:&#91;{&quot;type&quot;:&quot;mesh3d&quot;,&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}&#93;,&quot;scatter&quot;:&#91;{&quot;fillpattern&quot;:{&quot;fillmode&quot;:&quot;overlay&quot;,&quot;size&quot;:10,&quot;solidity&quot;:0.2},&quot;type&quot;:&quot;scatter&quot;}&#93;,&quot;parcoords&quot;:&#91;{&quot;type&quot;:&quot;parcoords&quot;,&quot;line&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}}&#93;,&quot;scatterpolargl&quot;:&#91;{&quot;type&quot;:&quot;scatterpolargl&quot;,&quot;marker&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}}&#93;,&quot;bar&quot;:&#91;{&quot;error_x&quot;:{&quot;color&quot;:&quot;#2a3f5f&quot;},&quot;error_y&quot;:{&quot;color&quot;:&quot;#2a3f5f&quot;},&quot;marker&quot;:{&quot;line&quot;:{&quot;color&quot;:&quot;#E5ECF6&quot;,&quot;width&quot;:0.5},&quot;pattern&quot;:{&quot;fillmode&quot;:&quot;overlay&quot;,&quot;size&quot;:10,&quot;solidity&quot;:0.2}},&quot;type&quot;:&quot;bar&quot;}&#93;,&quot;scattergeo&quot;:&#91;{&quot;type&quot;:&quot;scattergeo&quot;,&quot;marker&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}}&#93;,&quot;scatterpolar&quot;:&#91;{&quot;type&quot;:&quot;scatterpolar&quot;,&quot;marker&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}}&#93;,&quot;histogram&quot;:&#91;{&quot;marker&quot;:{&quot;pattern&quot;:{&quot;fillmode&quot;:&quot;overlay&quot;,&quot;size&quot;:10,&quot;solidity&quot;:0.2}},&quot;type&quot;:&quot;histogram&quot;}&#93;,&quot;scattergl&quot;:&#91;{&quot;type&quot;:&quot;scattergl&quot;,&quot;marker&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}}&#93;,&quot;scatter3d&quot;:&#91;{&quot;type&quot;:&quot;scatter3d&quot;,&quot;line&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}},&quot;marker&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}}&#93;,&quot;scattermap&quot;:&#91;{&quot;type&quot;:&quot;scattermap&quot;,&quot;marker&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}}&#93;,&quot;scatterternary&quot;:&#91;{&quot;type&quot;:&quot;scatterternary&quot;,&quot;marker&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}}&#93;,&quot;scattercarpet&quot;:&#91;{&quot;type&quot;:&quot;scattercarpet&quot;,&quot;marker&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}}}&#93;,&quot;carpet&quot;:&#91;{&quot;aaxis&quot;:{&quot;endlinecolor&quot;:&quot;#2a3f5f&quot;,&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;minorgridcolor&quot;:&quot;white&quot;,&quot;startlinecolor&quot;:&quot;#2a3f5f&quot;},&quot;baxis&quot;:{&quot;endlinecolor&quot;:&quot;#2a3f5f&quot;,&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;minorgridcolor&quot;:&quot;white&quot;,&quot;startlinecolor&quot;:&quot;#2a3f5f&quot;},&quot;type&quot;:&quot;carpet&quot;}&#93;,&quot;table&quot;:&#91;{&quot;cells&quot;:{&quot;fill&quot;:{&quot;color&quot;:&quot;#EBF0F8&quot;},&quot;line&quot;:{&quot;color&quot;:&quot;white&quot;}},&quot;header&quot;:{&quot;fill&quot;:{&quot;color&quot;:&quot;#C8D4E3&quot;},&quot;line&quot;:{&quot;color&quot;:&quot;white&quot;}},&quot;type&quot;:&quot;table&quot;}&#93;,&quot;barpolar&quot;:&#91;{&quot;marker&quot;:{&quot;line&quot;:{&quot;color&quot;:&quot;#E5ECF6&quot;,&quot;width&quot;:0.5},&quot;pattern&quot;:{&quot;fillmode&quot;:&quot;overlay&quot;,&quot;size&quot;:10,&quot;solidity&quot;:0.2}},&quot;type&quot;:&quot;barpolar&quot;}&#93;,&quot;pie&quot;:&#91;{&quot;automargin&quot;:true,&quot;type&quot;:&quot;pie&quot;}&#93;},&quot;layout&quot;:{&quot;autotypenumbers&quot;:&quot;strict&quot;,&quot;colorway&quot;:&#91;&quot;#636efa&quot;,&quot;#EF553B&quot;,&quot;#00cc96&quot;,&quot;#ab63fa&quot;,&quot;#FFA15A&quot;,&quot;#19d3f3&quot;,&quot;#FF6692&quot;,&quot;#B6E880&quot;,&quot;#FF97FF&quot;,&quot;#FECB52&quot;&#93;,&quot;font&quot;:{&quot;color&quot;:&quot;#2a3f5f&quot;},&quot;hovermode&quot;:&quot;closest&quot;,&quot;hoverlabel&quot;:{&quot;align&quot;:&quot;left&quot;},&quot;paper_bgcolor&quot;:&quot;white&quot;,&quot;plot_bgcolor&quot;:&quot;#E5ECF6&quot;,&quot;polar&quot;:{&quot;bgcolor&quot;:&quot;#E5ECF6&quot;,&quot;angularaxis&quot;:{&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;ticks&quot;:&quot;&quot;},&quot;radialaxis&quot;:{&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;ticks&quot;:&quot;&quot;}},&quot;ternary&quot;:{&quot;bgcolor&quot;:&quot;#E5ECF6&quot;,&quot;aaxis&quot;:{&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;ticks&quot;:&quot;&quot;},&quot;baxis&quot;:{&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;ticks&quot;:&quot;&quot;},&quot;caxis&quot;:{&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;ticks&quot;:&quot;&quot;}},&quot;coloraxis&quot;:{&quot;colorbar&quot;:{&quot;outlinewidth&quot;:0,&quot;ticks&quot;:&quot;&quot;}},&quot;colorscale&quot;:{&quot;sequential&quot;:&#91;&#91;0.0,&quot;#0d0887&quot;&#93;,&#91;0.1111111111111111,&quot;#46039f&quot;&#93;,&#91;0.2222222222222222,&quot;#7201a8&quot;&#93;,&#91;0.3333333333333333,&quot;#9c179e&quot;&#93;,&#91;0.4444444444444444,&quot;#bd3786&quot;&#93;,&#91;0.5555555555555556,&quot;#d8576b&quot;&#93;,&#91;0.6666666666666666,&quot;#ed7953&quot;&#93;,&#91;0.7777777777777778,&quot;#fb9f3a&quot;&#93;,&#91;0.8888888888888888,&quot;#fdca26&quot;&#93;,&#91;1.0,&quot;#f0f921&quot;&#93;&#93;,&quot;sequentialminus&quot;:&#91;&#91;0.0,&quot;#0d0887&quot;&#93;,&#91;0.1111111111111111,&quot;#46039f&quot;&#93;,&#91;0.2222222222222222,&quot;#7201a8&quot;&#93;,&#91;0.3333333333333333,&quot;#9c179e&quot;&#93;,&#91;0.4444444444444444,&quot;#bd3786&quot;&#93;,&#91;0.5555555555555556,&quot;#d8576b&quot;&#93;,&#91;0.6666666666666666,&quot;#ed7953&quot;&#93;,&#91;0.7777777777777778,&quot;#fb9f3a&quot;&#93;,&#91;0.8888888888888888,&quot;#fdca26&quot;&#93;,&#91;1.0,&quot;#f0f921&quot;&#93;&#93;,&quot;diverging&quot;:&#91;&#91;0,&quot;#8e0152&quot;&#93;,&#91;0.1,&quot;#c51b7d&quot;&#93;,&#91;0.2,&quot;#de77ae&quot;&#93;,&#91;0.3,&quot;#f1b6da&quot;&#93;,&#91;0.4,&quot;#fde0ef&quot;&#93;,&#91;0.5,&quot;#f7f7f7&quot;&#93;,&#91;0.6,&quot;#e6f5d0&quot;&#93;,&#91;0.7,&quot;#b8e186&quot;&#93;,&#91;0.8,&quot;#7fbc41&quot;&#93;,&#91;0.9,&quot;#4d9221&quot;&#93;,&#91;1,&quot;#276419&quot;&#93;&#93;},&quot;xaxis&quot;:{&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;ticks&quot;:&quot;&quot;,&quot;title&quot;:{&quot;standoff&quot;:15},&quot;zerolinecolor&quot;:&quot;white&quot;,&quot;automargin&quot;:true,&quot;zerolinewidth&quot;:2},&quot;yaxis&quot;:{&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;ticks&quot;:&quot;&quot;,&quot;title&quot;:{&quot;standoff&quot;:15},&quot;zerolinecolor&quot;:&quot;white&quot;,&quot;automargin&quot;:true,&quot;zerolinewidth&quot;:2},&quot;scene&quot;:{&quot;xaxis&quot;:{&quot;backgroundcolor&quot;:&quot;#E5ECF6&quot;,&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;showbackground&quot;:true,&quot;ticks&quot;:&quot;&quot;,&quot;zerolinecolor&quot;:&quot;white&quot;,&quot;gridwidth&quot;:2},&quot;yaxis&quot;:{&quot;backgroundcolor&quot;:&quot;#E5ECF6&quot;,&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;showbackground&quot;:true,&quot;ticks&quot;:&quot;&quot;,&quot;zerolinecolor&quot;:&quot;white&quot;,&quot;gridwidth&quot;:2},&quot;zaxis&quot;:{&quot;backgroundcolor&quot;:&quot;#E5ECF6&quot;,&quot;gridcolor&quot;:&quot;white&quot;,&quot;linecolor&quot;:&quot;white&quot;,&quot;showbackground&quot;:true,&quot;ticks&quot;:&quot;&quot;,&quot;zerolinecolor&quot;:&quot;white&quot;,&quot;gridwidth&quot;:2}},&quot;shapedefaults&quot;:{&quot;line&quot;:{&quot;color&quot;:&quot;#2a3f5f&quot;}},&quot;annotationdefaults&quot;:{&quot;arrowcolor&quot;:&quot;#2a3f5f&quot;,&quot;arrowhead&quot;:0,&quot;arrowwidth&quot;:1},&quot;geo&quot;:{&quot;bgcolor&quot;:&quot;white&quot;,&quot;landcolor&quot;:&quot;#E5ECF6&quot;,&quot;subunitcolor&quot;:&quot;white&quot;,&quot;showland&quot;:true,&quot;showlakes&quot;:true,&quot;lakecolor&quot;:&quot;white&quot;},&quot;title&quot;:{&quot;x&quot;:0.05}}},&quot;shapes&quot;:&#91;{&quot;line&quot;:{&quot;color&quot;:&quot;#b9b8b2&quot;,&quot;width&quot;:1},&quot;type&quot;:&quot;line&quot;,&quot;x0&quot;:0,&quot;x1&quot;:1,&quot;xref&quot;:&quot;x domain&quot;,&quot;y0&quot;:0,&quot;y1&quot;:0,&quot;yref&quot;:&quot;y&quot;}&#93;,&quot;title&quot;:{&quot;font&quot;:{&quot;size&quot;:16,&quot;color&quot;:&quot;#0b0b0b&quot;},&quot;text&quot;:&quot;&#92;u003cb&#92;u003eUnited States \u2014 primary balance&#92;u003c/b&#92;u003e&#92;u003cbr&#92;u003e&#92;u003cspan style=&#x27;font-size:12px;color:#52514e&#x27;&#92;u003e% of GDP \u00b7 surplus above the zero line \u00b7 IMF Fiscal Monitor&#92;u003c/span&#92;u003e&quot;},&quot;font&quot;:{&quot;size&quot;:13,&quot;color&quot;:&quot;#52514e&quot;},&quot;legend&quot;:{&quot;title&quot;:{&quot;text&quot;:&quot;&quot;},&quot;orientation&quot;:&quot;h&quot;,&quot;yanchor&quot;:&quot;bottom&quot;,&quot;y&quot;:1.0,&quot;x&quot;:0},&quot;margin&quot;:{&quot;l&quot;:60,&quot;r&quot;:30,&quot;t&quot;:95,&quot;b&quot;:50},&quot;paper_bgcolor&quot;:&quot;#fcfcfb&quot;,&quot;plot_bgcolor&quot;:&quot;#fcfcfb&quot;,&quot;hovermode&quot;:&quot;x unified&quot;,&quot;height&quot;:440,&quot;xaxis&quot;:{&quot;showgrid&quot;:false,&quot;showline&quot;:true,&quot;linecolor&quot;:&quot;#e8e7e3&quot;,&quot;ticks&quot;:&quot;outside&quot;,&quot;tickcolor&quot;:&quot;#e8e7e3&quot;},&quot;yaxis&quot;:{&quot;showgrid&quot;:true,&quot;gridcolor&quot;:&quot;#e8e7e3&quot;,&quot;zeroline&quot;:false,&quot;ticksuffix&quot;:&quot;%&quot;},&quot;dragmode&quot;:&quot;zoom&quot;}}' data-config='{}'></marimo-plotly>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "a297152115a4377f5cb394d75026df87",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"build-the-country-year-panel\">Build the country-year panel</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "04b7c0d4068c38c30b1b95b964ed1b63",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "1560cf57d53272eca0d30699cb43a243",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "gDIS",
+      "code_hash": "f05cad2d34e10225d6ab4e28f5b35600",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "57f6dd8dd3901c1b1158f35ddbf9c2a0",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": "1f3167b3417845dcde0fe3e1c200f6ed",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"item-2-country-level-debt-statistics-selected-countries\">Item 2: Country-Level Debt Statistics (selected countries)</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": "3f1f7dc6192d65f568191a52b6c08eef",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "cjel",
+      "code_hash": "e0773f25a11538429eb8b45d8bf47b04",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"item-3-identify-countries-with-unsustainable-debt-projections\">Item 3: Identify countries with unsustainable debt projections</h3>\n<span class=\"paragraph\"><em>Note that \"unsustainable\" is defined as a debt-to-GDP ratio of at least 80% for developing economies and at least 120% for advanced economies.</em></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dqKi",
+      "code_hash": "8a3922da08b7159a07c89383282060f1",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Amfy",
+      "code_hash": "47bfafd4bc080fa99c71a5136c4025f9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"item-4-minmaxmean-real-gdp-growth-rates-by-country\">Item 4: Min/Max/Mean Real GDP Growth Rates by Country:</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "CKhx",
+      "code_hash": "109538b7156be83f3d78c699726d142e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='CKhx-0' random-id='1719bdae-bcc7-b71f-871d-b533ce0dd343'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;entity&#92;&quot;:&#92;&quot;Brazil&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:-4.4,&#92;&quot;max_growth&#92;&quot;:9.2,&#92;&quot;mean_growth&#92;&quot;:2.37},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Indonesia&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:-13.1,&#92;&quot;max_growth&#92;&quot;:9.9,&#92;&quot;mean_growth&#92;&quot;:5.27},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Egypt&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:0.3,&#92;&quot;max_growth&#92;&quot;:8.9,&#92;&quot;mean_growth&#92;&quot;:4.5},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Finland&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:-8.1,&#92;&quot;max_growth&#92;&quot;:6.4,&#92;&quot;mean_growth&#92;&quot;:1.93},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Hungary&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:-11.9,&#92;&quot;max_growth&#92;&quot;:7.2,&#92;&quot;mean_growth&#92;&quot;:1.58},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Italy&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:-8.9,&#92;&quot;max_growth&#92;&quot;:8.9,&#92;&quot;mean_growth&#92;&quot;:1.29},{&#92;&quot;entity&#92;&quot;:&#92;&quot;South Africa&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:-6.2,&#92;&quot;max_growth&#92;&quot;:6.6,&#92;&quot;mean_growth&#92;&quot;:2.03},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Hong Kong SAR&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:-6.5,&#92;&quot;max_growth&#92;&quot;:13.4,&#92;&quot;mean_growth&#92;&quot;:4.07},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Germany&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:-5.5,&#92;&quot;max_growth&#92;&quot;:5.7,&#92;&quot;mean_growth&#92;&quot;:1.55},{&#92;&quot;entity&#92;&quot;:&#92;&quot;Mexico&#92;&quot;,&#92;&quot;min_growth&#92;&quot;:-8.4,&#92;&quot;max_growth&#92;&quot;:9.6,&#92;&quot;mean_growth&#92;&quot;:2.22}&#93;&quot;' data-total-rows='20' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;entity&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;min_growth&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;max_growth&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;mean_growth&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "jqya",
+      "code_hash": "171767bd0641b9f6adbadd68aca990bd",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"item-5-calculate-implied-effective-interest-rate\">Item 5: Calculate Implied Effective Interest Rate</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "CxTx",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "cvmQ",
+      "code_hash": "4d519ec38d8a8a2988070b5871ae69ad",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "LAFX",
+      "code_hash": "183fd8aee07bf4f2c79b3772ba7ac762",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"item-6-calculate-2025-inflation-for-the-20-countries\">Item 6: Calculate 2025 Inflation for the 20 Countries</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "jEGA",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "dekG",
+      "code_hash": "89b73dd8defc9863514e1dd40e510aec",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "rVLf",
+      "code_hash": "f930a93b562e0adc9351a8a72c0c1df5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"item-7-long-term-nominal-interest-rates-by-country\">Item 7: Long-Term Nominal Interest Rates by Country</h3></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "LDFd",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     }
   ]
